@@ -12,7 +12,7 @@ deployment.
 **Frontend:** React · Vite · HTML/CSS · Bootstrap  
 **Data & DevOps:** MariaDB · MySQL · Docker · Linux · Git
 
-## 🚀 Featured project – Starboxx Scout (IHK final project, private repo)
+## 🚀 Featured project – [Starboxx Scout](https://github.com/vitaliysmancer/starboxx-scout) (IHK final project)
 AI-assisted onboarding chat for a casting platform, built during my internship at starboxx:
 - REST backend with Python/FastAPI and MariaDB
 - React frontend with voice input, camera upload and geolocation
