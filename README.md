@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Vitali 👋
 
-<!--
-**vitaliysmancer/vitaliysmancer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Application Developer from Berlin · Fachinformatiker für Anwendungsentwicklung (IHK)
 
-Here are some ideas to get you started:
+After 10+ years in international sales, logistics and translation I retrained as an
+application developer. I like building practical tools – from database design to
+deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech stack
+**Languages:** Java · Python · JavaScript · SQL · PHP · C# · C  
+**Backend:** FastAPI · REST APIs · pytest  
+**Frontend:** React · Vite · HTML/CSS · Bootstrap  
+**Data & DevOps:** MariaDB · MySQL · Docker · Linux · Git
+
+## 🚀 Featured project – Starboxx Scout (IHK final project, private repo)
+AI-assisted onboarding chat for a casting platform, built during my internship at starboxx:
+- REST backend with Python/FastAPI and MariaDB
+- React frontend with voice input, camera upload and geolocation
+- Gemini API for phrasing questions, dialog logic in own code
+- ~390 automated tests with pytest, deployed with Docker on a Linux VPS (HTTPS)
+
+## 📂 Learning projects
+| Project | Language | What it does |
+|---|---|---|
+| [Benutzerverwaltung](https://github.com/vitaliysmancer/Benutzerverwaltung) | Java | Console app for user registration and login |
+| [ExchangeRates](https://github.com/vitaliysmancer/ExchangeRates) | C# | Console currency converter |
+| [Todo-liste](https://github.com/vitaliysmancer/Todo-liste) | C | To-do list with file storage |
+| [Zufallszitategenerator](https://github.com/vitaliysmancer/Zufallszitategenerator) | PHP | Random quote generator |
+
+## 🌍 Languages
+Russian (native) · German · English · Latvian
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/vitali-smancer-153660179) · vitaliy.smancer@gmail.com
+
+*Open to Junior Developer roles in Berlin (on-site / hybrid).*
