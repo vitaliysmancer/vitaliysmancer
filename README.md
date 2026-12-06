@@ -28,7 +28,7 @@ AI-assisted onboarding chat for a casting platform, built during my internship a
 | [Zufallszitategenerator](https://github.com/vitaliysmancer/Zufallszitategenerator) | PHP | Random quote generator |
 
 ## 🌍 Languages
- German(advanced) · English (advanced) · Russian (native) · Latvian (upper-intermediate) ·
+ German (advanced) · English (advanced) · Russian (native) · Latvian (upper-intermediate) ·
 
 ## 📫 Contact
 [Online CV](https://vitaliysmancer.github.io/Mein-Lebenslauf/) · [LinkedIn](https://www.linkedin.com/in/vitali-smancer-153660179) · vitaliy.smancer@gmail.com
