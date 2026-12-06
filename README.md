@@ -31,6 +31,6 @@ AI-assisted onboarding chat for a casting platform, built during my internship a
 Russian (native) · German · English · Latvian
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/vitali-smancer-153660179) · vitaliy.smancer@gmail.com
+[Online CV](https://vitaliysmancer.github.io/Mein-Lebenslauf/) · [LinkedIn](https://www.linkedin.com/in/vitali-smancer-153660179) · vitaliy.smancer@gmail.com
 
 *Open to Junior Developer roles in Berlin (on-site / hybrid).*
